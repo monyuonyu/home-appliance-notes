@@ -1,7 +1,12 @@
+**日本語** | [English](README.en.md) | [简体中文](README.zh-CN.md)
+
 # 家電の通信メモ（ダイキン・SwitchBot・東芝 IoLIFE）
 
 自宅の家電を自分のプログラムから動かすために調べた、通信の仕様のまとめです。
+外部の道具に頼らず、家の中から直接、またはメーカーのクラウド経由で動かせます。
 **非公式**です。各社とは関係がなく、メーカーの更新で動かなくなることがあります。
+
+Notes on how to talk to Daikin and Toshiba air conditioners and SwitchBot from your own programs. → [English](README.en.md)
 
 | 機器 | つなぎ方 | 確かめた範囲 |
 |---|---|---|
